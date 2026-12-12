@@ -425,7 +425,8 @@ input[type=checkbox]{width:24px;height:24px;min-height:0;padding:0;accent-color:
 .todo{gap:10px;align-items:flex-start}.todo .tdck{width:22px;height:22px;margin:4px 0 0;flex:none;accent-color:var(--fill)}.todo.dn .t{text-decoration:line-through;color:var(--mute)}.tdh{margin:0 0 8px;font-size:20px}ol.steps{margin:6px 0;padding-left:20px}ol.steps li{margin:4px 0}
 .ctile{position:relative}
 .pick{display:block;width:100%;text-align:left;padding:16px;margin:0 0 10px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);font:inherit;cursor:pointer}.pick b{display:block;font-size:18px;margin-bottom:4px}
-.pick.pk-task{background:color-mix(in srgb,#e6b000 14%,var(--bg));border-color:color-mix(in srgb,#e6b000 45%,var(--line))}.pick.pk-job{background:color-mix(in srgb,var(--fill) 11%,var(--bg));border-color:color-mix(in srgb,var(--fill) 35%,var(--line))}.pick.pk-inv{background:var(--okbg);border-color:color-mix(in srgb,var(--ok) 35%,var(--line))}   /* Add New on the Calendar: the same colors as the calendar's dots */.pick span{color:var(--mute);font-size:14px;line-height:1.4;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;min-height:2.8em}   /* every pick card the same size: a title and two lines */
+.pick.pk-task b{color:light-dark(#b08500,#f0c23a)}.pick.pk-job b{color:var(--brand)}.pick.pk-inv b{color:var(--red)}   /* Add New on the Calendar: white cards, titles in the calendar's colors (tasks gold, jobs navy, invoices due red) */
+.pick span{color:var(--mute);font-size:14px;line-height:1.4;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;min-height:2.8em}   /* every pick card the same size: a title and two lines */
 .job .jsum .tt{font-family:var(--disp);font-size:19px}.jsum{display:flex;gap:12px;width:100%;text-align:left}.jl{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:2px}.jl .pill{margin-bottom:4px}.jsum .tt{font-weight:700;font-size:16px;line-height:1.25}.jsum .cust{font-weight:600;font-size:14px}.jsum .m{font-size:13px;color:var(--mute)}.jr{flex:none;max-width:45%;display:flex;flex-direction:column;align-items:flex-end;gap:8px;text-align:right}.jw b{display:block;font-size:14px}.jw b.mute{color:var(--mute);font-weight:600}.jw span{display:block;font-size:13px;color:var(--mute)}.ist{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:999px;white-space:nowrap}.ist i{width:7px;height:7px;border-radius:50%;background:currentColor;flex:none}.ist.due{background:var(--redbg);color:var(--red)}.ist.ok{background:var(--okbg);color:var(--ok)}.ist.est{background:color-mix(in srgb,var(--brand) 14%,transparent);color:var(--brand)}.ist.none{color:var(--mute);background:transparent;padding-right:0}.row.jrow{flex-direction:column;align-items:stretch;gap:6px}
 .dot.k-todo{background:#e6b000}
 .setrow .sic{width:34px;height:34px;flex:none;display:grid;place-items:center;border-radius:10px;background:color-mix(in srgb,var(--brand) 10%,transparent);font-size:17px}.setrow{align-items:center;gap:12px}
@@ -655,9 +656,9 @@ details.more>div{margin-top:8px}
 <div id="scrim"><div id="sheet" role="dialog" aria-modal="true" tabindex="-1"></div></div>
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script src="assets.js?v=202612121800"></script>
-<script src="catalog.js?v=202612121800"></script>
-<script src="content.js?v=202612121800"></script>
-<script src="app.js?v=202612121800"></script>
+<script src="assets.js?v=202612121830"></script>
+<script src="catalog.js?v=202612121830"></script>
+<script src="content.js?v=202612121830"></script>
+<script src="app.js?v=202612121830"></script>
 </body>
 </html>
