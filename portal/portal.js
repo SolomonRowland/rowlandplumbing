@@ -132,12 +132,12 @@ function jobLine() {
   if (P.start) return `Scheduled for ${esc(fmtWeekday(P.start))}${wallTime(P.start) ? ', around ' + esc(wallTime(P.start)) : ''}.`;
   return 'We’ll confirm a date with you soon.';
 }
-/* A maintenance plan member sees when the next visit is. Nothing else about the plan is on this page. */
+/* A Maintenance Program member sees when the next visit is. Nothing else about the plan is on this page. */
 function planLine() {
   const p = P.plan; if (!p || typeof p !== 'object') return '';
-  if (p.visit === true) return '<div class="sub"><b>Maintenance plan member.</b> This is your plan visit.</div>';
+  if (p.visit === true) return '<div class="sub"><b>Maintenance Program member.</b> This is your maintenance visit.</div>';
   const ok = typeof p.next === 'string' && /^\d{4}-(0[1-9]|1[0-2])$/.test(p.next), m = ok ? new Date(p.next + '-15T12:00:00').toLocaleDateString('en-US', { month: 'long', year: 'numeric' }) : '';
-  return m ? `<div class="sub"><b>Maintenance plan member.</b> Next visit: ${esc(m)}.</div>` : '';
+  return m ? `<div class="sub"><b>Maintenance Program member.</b> Next visit: ${esc(m)}.</div>` : '';
 }
 function jobCard() {
   const tasks = P.tasks || [], n = tasks.length, d = doneCount(), next = tasks.findIndex(t => !t.d);

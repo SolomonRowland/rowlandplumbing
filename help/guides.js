@@ -33,7 +33,7 @@ window.RP_HELP = {
       steps: [
         ['1. Add the customer', 'Directory, Customers, <b>New Customer</b>. Or skip this and add them right inside the new job.', 'cust-new'],
         ['2. Create the job', 'Work, <b>New Job</b>. Pick the service, pick or add the customer, and set the date. Picking a service fills in the tasks, materials and price for you.', 'job-form-svc'],
-        ['3. Send an estimate (optional)', 'In the job, under Estimate and Invoice, tap <b>Create Estimate</b>. Skip it for small jobs and tap <b>Invoice Without Estimate</b> later instead.', 'bill-start'],
+        ['3. Send an estimate (optional)', 'In the job, under Estimate and Invoice, tap <b>Create Estimate</b> on the left. Skip it for small jobs and tap <b>Create Invoice</b> on the right later instead.', 'bill-start'],
         ['4. Customer approves', 'Open the estimate, tap <b>Approved</b>, then <b>Convert to Invoice</b>. The estimate becomes the invoice with the same lines.', 'bill-approve'],
         ['5. Head out', 'On the job, <b>On My Way</b> texts the customer the arrival time you pick. <b>Directions</b> opens Maps without texting anyone.', 'job-contact'],
         ['6. Arrive and do the work', 'Set the status to <b>In Progress</b> when you get there. The app stamps your arrival time. Check off tasks and mark materials used as you go.', 'job-status'],
@@ -67,7 +67,7 @@ window.RP_HELP = {
         ['Address and date', 'The address fills in from the customer. Change it if the job is somewhere else. Leave the date blank if it is not scheduled yet. Check <b>Urgent</b> to flag it. <b>More Details</b> has the end time, crew and description.', 'job-form-when'],
         ['Save, then set the status', 'Tap <b>Save</b> and the job opens. Use the status menu at the top: <b>New Request</b>, <b>Scheduled</b>, <b>In Progress</b>, <b>Completed</b> or <b>Cancelled</b>. In Progress stamps the time you arrived. Picking Scheduled on a job with no date asks for the date first, with today filled in.', 'job-status'],
         ['Call, text and On My Way', 'Under the customer’s name are Call, Text, <b>On My Way</b> and Directions.', 'job-contact'],
-        ['On My Way', 'Pick about how long until you get there, from 5 minutes to an hour. <b>Text Customer, Then Directions</b> opens the message ready to send, and Maps opens when you come back. The app doesn’t use your location. The Customer Portal shows the same arrival time. To just drive there without a text, tap <b>Directions</b> on the job instead.', 'job-omw'],
+        ['On My Way', 'Pick about how long until you get there, from 5 minutes to an hour. <b>Text Customer</b> opens the message ready to send. The app doesn’t use your location. The Customer Portal shows the same arrival time. When you’re ready to drive, tap <b>Directions</b> and your Maps app opens.', 'job-omw'],
         ['Website requests', 'Requests from your website land on Home under <b>New Requests</b> and send you a notification. Open one, call the customer, then set a date to make it Scheduled.', 'job-requests']
       ],
       tips: ['A job with a date shows on the Calendar and in Today’s Jobs on Home.', 'Cancelled jobs stay on record. Change the status back any time.'],
@@ -87,27 +87,27 @@ window.RP_HELP = {
       see: ['job']
     },
     plan: {
-      t: 'Maintenance Plans and Referrals', s: 'Yearly visits at a member rate, and a thank-you for referrals',
-      intro: 'A customer on the maintenance plan gets a scheduled visit once or twice a year at a member rate. Nothing is collected up front. The visit is a normal job, and the invoice goes out after the work with the discount already on it. A customer who sends you a new customer earns a discount on one maintenance visit.',
+      t: 'Maintenance Program and Referrals', s: 'Yearly visits at a member rate, and a thank-you for referrals',
+      intro: 'A customer enrolled in the Maintenance Program gets a scheduled visit once or twice a year at a member rate. Nothing is collected up front. The visit is a normal job, and the invoice goes out after the work with the discount already on it. A customer who sends you a new customer earns a discount on one maintenance visit.',
       steps: [
-        ['Enroll a customer', 'Open the customer and scroll to <b>Maintenance Plan</b>. Tap <b>Enroll in Maintenance Plan</b>.', 'plan-enroll'],
-        ['How often, when and the rate', 'Choose <b>Once a Year</b> or <b>Twice a Year</b>, pick the month of the next visit, and set the member rate. Tap <b>Enroll</b>. The record now shows <b>Plan Member</b> and the month of the next visit.', 'plan-form'],
-        ['A task tells you when a visit is due', 'About three weeks before the visit month, a task shows up with your other tasks: schedule their maintenance visit. It comes with a ready text asking what day works.', 'plan-task'],
-        ['Schedule the visit', 'Tap <b>Schedule Visit</b> on the task or on the customer’s record. A new job opens with the customer and the Plumbing Maintenance Visit checklist filled in. Pick the date and save. The task checks itself off.', 'plan-visit'],
-        ['Invoice after the work', 'When the visit is done, tap <b>Complete and Invoice</b> like any job. The invoice already has the <b>Maintenance Plan Discount</b> on it. The plan then moves on to the next visit, six months or a year out.', 'plan-invoice'],
+        ['Enroll a customer', 'Open the customer and scroll to <b>Maintenance Program</b>. Tap <b>Enroll in Maintenance Program</b>.', 'plan-enroll'],
+        ['How often, when and the rate', 'Choose <b>Once a Year</b> or <b>Twice a Year</b>, pick the month of the next visit, and set the member rate. Tap <b>Enroll</b>. The record now shows <b>Member</b> and the month of the next visit.', 'plan-form'],
+        ['The visit goes on the job list a month ahead', 'A month before the visit month, the visit shows up on the job list as a <b>New Request</b> with the Plumbing Maintenance Visit checklist, and a task shows up with your other tasks: schedule their maintenance visit. It comes with a ready text asking what day works.', 'plan-task'],
+        ['Schedule the visit', 'Tap <b>Schedule Visit</b> on the task or on the customer’s record, pick the date and time, and tap Schedule. The visit moves to Scheduled and the task checks itself off. If the visit was deleted, Schedule Visit starts a new one with the checklist filled in.', 'plan-visit'],
+        ['Invoice after the work', 'When the visit is done, tap <b>Complete and Invoice</b> like any job. The invoice already has the <b>Maintenance Program Discount</b> on it. The enrollment then moves on to the next visit, six months or a year out.', 'plan-invoice'],
         ['Who referred them', 'When you add or edit a customer, fill in <b>Referred By</b> with the customer who sent them. It has to be someone already in Customers.', 'plan-refby'],
-        ['The thank-you', 'Once the new customer pays an invoice, the one who sent them earns a thank-you: a discount on one maintenance visit. A task appears with a ready thank-you text. Their record shows it under <b>Referrals</b>, and it goes on their next plan visit’s invoice by itself, in place of the member rate.', 'plan-ref'],
-        ['See every member', 'Tap <b>Directory</b>, <b>Customers</b>, then <b>Maintenance Plans</b>. Members are listed with the soonest visit first, followed by any thank-yous waiting to be used.', 'plan-list'],
-        ['Set the rates', 'In <b>Settings</b>, tap <b>Maintenance Plan and Referrals</b> to set the member rate for new members, the referral thank-you, and which service a plan visit uses. Change the visit’s checklist or price under Directory, Services.', 'plan-settings']
+        ['The thank-you', 'Once the new customer pays an invoice, the one who sent them earns a thank-you: a discount on one maintenance visit. A task appears with a ready thank-you text. Their record shows it under <b>Referrals</b>, and it goes on their next program visit’s invoice by itself, in place of the member rate.', 'plan-ref'],
+        ['See every member', 'Tap <b>Directory</b>, <b>Customers</b>, then <b>Maintenance Program</b>. Members are listed with the soonest visit first, followed by any thank-yous waiting to be used.', 'plan-list'],
+        ['Set the rates', 'In <b>Settings</b>, tap <b>Maintenance Program and Referrals</b> to set the member rate for new members, the referral thank-you, and which service a program visit uses. Change the visit’s checklist or price under Directory, Services.', 'plan-settings']
       ],
-      tips: ['The customer sees “Maintenance plan member” and the month of their next visit on their Customer Portal page. The rate and referrals never show there.', 'Did the visit as part of another job? Open that job, tap Edit, and tick Maintenance Plan Visit so it counts.', 'On any invoice for a member, the Discount box has a Use Member Rate button. A waiting thank-you has a Use Referral Thank-You button.', 'To stop a plan, open the customer, tap Edit Plan, then End Plan. Past visits and invoices stay as they are.', 'Keep the plan billed after each visit. Charging a fee for the plan itself, or promising free repairs, can fall under Florida’s service warranty rules (Chapter 634), so check with your accountant or insurance agent first.'],
+      tips: ['The customer sees “Maintenance Program member” and the month of their next visit on their Customer Portal page. The rate and referrals never show there.', 'Did the visit as part of another job? Open that job, tap Edit, and tick Maintenance Program Visit so it counts.', 'On any invoice for a member, the Discount box has a Use Member Rate button. A waiting thank-you has a Use Referral Thank-You button.', 'To take someone out, open the customer, tap Edit Enrollment, then End Enrollment. Past visits and invoices stay as they are.', 'Keep the program billed after each visit. Charging a fee for the program itself, or promising free repairs, can fall under Florida’s service warranty rules (Chapter 634), so check with your accountant or insurance agent first.'],
       see: ['cust', 'job', 'bill', 'portal']
     },
     bill: {
       t: 'Estimates and Invoices', s: 'Start either way, convert, options and terms',
       intro: 'You can start with an estimate and convert it to an invoice once the customer says yes, or skip the estimate and go straight to an invoice. Both are tied to a job.',
       steps: [
-        ['Start from the job', 'Open the job. Under <b>Estimate and Invoice</b>, tap <b>Create Estimate</b>, or <b>Invoice Without Estimate</b> to skip straight to billing. Either one starts with the job’s service price, or its One-Time price, already filled in. The bar shows where the job is: Estimate, Work, Invoice, Paid.', 'bill-start'],
+        ['Start from the job', 'Open the job. Under <b>Estimate and Invoice</b>, the estimate is on the left and the invoice on the right, each with its status on top, like Not sent, Sent, Converted, Unpaid or Paid. Tap <b>Create Estimate</b>, or <b>Create Invoice</b> to skip straight to billing. Either one starts with the job’s service price, or its One-Time price, already filled in.', 'bill-start'],
         ['Or from the Invoices list', 'Tap <b>Work</b>, then <b>Invoices</b>, then <b>New Estimate/Invoice</b>, and pick the job.', 'bill-from-work'],
         ['Labor', 'Pick the job. Hours fill in from the job’s tasks and the rate comes from Settings. Change either one for this estimate.', 'bill-labor'],
         ['Materials', '<b>Copy from Job</b> brings in the job’s materials with your prices. Add more from the Price Book. Change the quantity or price on any line.', 'bill-mats'],
@@ -131,7 +131,7 @@ window.RP_HELP = {
         ['Send the invoice', 'In <b>Share with the Customer</b>, tap <b>Invoice</b>. Email sends the PDF. Text sends a short note with a link where the customer sees the invoice and the ways to pay.', 'pay-share'],
         ['Record a part payment', 'Under <b>Payments</b>, enter the amount, how they paid, the date and a note like a check number. Tap <b>Record Part Payment</b>. The balance updates, and the invoice shows as Partly paid with what is left.', 'pay-part'],
         ['Paid in full', 'When the rest comes in, tap <b>Paid in Full</b>. The invoice turns Paid and the paid receipt is ready to send.', 'pay-full'],
-        ['Quick mark paid from the job', 'On the job, pick how they paid next to <b>Paid by</b> and tap <b>Mark Paid</b>.', 'pay-job'],
+        ['Quick mark paid from the job', 'On the job, under the invoice, pick how they paid, like By Check, and tap <b>Mark Paid</b>.', 'pay-job'],
         ['Past due reminder', 'Past due invoices show a yellow banner. <b>Send Reminder</b> opens a text to the customer with the balance and a link.', 'pay-remind'],
         ['See the money', 'Work, Invoices: <b>Income</b> shows money received by week, month and year. <b>QuickBooks Export</b> downloads it for your books.', 'pay-income']
       ],
@@ -253,8 +253,8 @@ window.RP_HELP = {
       intro: 'Tap the gear at the top right to open Settings. Only the owner sees the Business section, Data and this Help Center.',
       steps: [
         ['Your own settings', '<b>Account</b>: your name, phone and password. <b>Appearance</b>: Simple or Detailed view and light or dark. <b>Backup</b>: download this month’s backup. <b>App Version</b>: get the newest version. <b>Notifications</b>: turn alerts on for this phone.', 'set-top'],
-        ['Business', '<b>Business Info</b>: name, phone, email, license and review link. <b>Invoices and Estimates</b>: labor rate, tax, numbers, terms and layout. <b>One-Tap PDF</b>: send PDFs in one tap on iPhone. <b>Ways to Pay</b>: how customers pay. <b>Maintenance Plan and Referrals</b>: the member rate, the referral thank-you and the visit service. <b>Customer Portal</b>: the on and off switch. <b>Team and Time Cards</b>: people, pay and payday.', 'set-biz'],
-        ['Data and help', '<b>Data</b>: backup, restore, archive and clear. <b>Data Usage</b>: how much is stored and how long it’s kept. <b>Help Center</b>: these guides. <b>About and Help</b>: saving status and how to add the app to your Home Screen.', 'set-help']
+        ['Business', '<b>Business Info</b>: name, phone, email, license and review link. <b>Invoices and Estimates</b>: labor rate, tax, numbers, terms and layout. <b>One-Tap PDF</b>: send PDFs in one tap on iPhone. <b>Ways to Pay</b>: how customers pay. <b>Maintenance Program and Referrals</b>: the member rate, the referral thank-you and the visit service. <b>Customer Portal</b>: the on and off switch. <b>Team and Time Cards</b>: people, pay and payday.', 'set-biz'],
+        ['Data and help', '<b>Data</b>: backup, restore and clear. <b>Data Usage</b>: how much is stored and how long it’s kept. <b>Help Center</b>: these guides. <b>About and Help</b>: saving status and how to add the app to your Home Screen.', 'set-help']
       ],
       see: ['exports', 'team', 'plan']
     },
@@ -276,7 +276,7 @@ window.RP_HELP = {
     exports: {
       t: 'Reports and Exports', s: 'Backups, QuickBooks, payroll and more', list: true,
       intro: 'Pick what you want to get out of the app. Each one shows where the button is and what the file has in it.',
-      kids: ['x-backup', 'x-qb', 'x-cust', 'x-inv', 'x-pays', 'x-income', 'x-payroll', 'x-time', 'x-jobs', 'x-excel', 'x-archive']
+      kids: ['x-backup', 'x-qb', 'x-cust', 'x-inv', 'x-pays', 'x-income', 'x-payroll', 'x-time', 'x-jobs', 'x-excel']
     },
     'x-backup': {
       t: 'Backup Everything', s: 'One file with all your data, once a month',
@@ -287,7 +287,7 @@ window.RP_HELP = {
         ['Restore one', 'Settings, <b>Data</b>, then <b>Restore a Backup</b>, and pick the file. It asks for your password first.', 'data-restore']
       ],
       tips: ['Photos aren’t in the backup. Completion report PDFs keep them.'],
-      see: ['x-archive']
+      see: ['x-jobs']
     },
     'x-qb': {
       t: 'QuickBooks Export', s: 'Customers and invoices to import into QuickBooks',
@@ -351,13 +351,12 @@ window.RP_HELP = {
       see: ['x-payroll']
     },
     'x-jobs': {
-      t: 'Jobs', s: 'Job records come out in the backup and the archive',
-      intro: 'There isn’t a separate jobs spreadsheet. Jobs come out two ways.',
+      t: 'Jobs', s: 'Every job is in the monthly backup',
+      intro: 'There isn’t a separate jobs spreadsheet. Every job is in the backup, and jobs stay in the app until you delete them.',
       steps: [
-        ['Every job', 'The monthly <b>Backup</b> has every job with its tasks, materials, notes and dates.', 'data-backup'],
-        ['Old finished jobs', 'The <b>Archive</b> download has a jobs list you can open in Excel, plus their invoices and photos.', 'data-archive']
+        ['Every job', 'The monthly <b>Backup</b> has every job with its tasks, materials, notes and dates.', 'data-backup']
       ],
-      see: ['x-backup', 'x-archive']
+      see: ['x-backup']
     },
     'x-excel': {
       t: 'Everything in Excel', s: 'One workbook for your accountant',
@@ -367,15 +366,6 @@ window.RP_HELP = {
       ],
       tips: ['This is the easiest file to send your accountant at tax time. Pick Last Year for the dates.'],
       see: ['x-qb']
-    },
-    'x-archive': {
-      t: 'Archive Old Jobs', s: 'Save and clear jobs older than 18 months',
-      intro: 'Jobs finished more than 18 months ago with nothing owed can be archived to keep the app fast. Customers are never deleted.',
-      steps: [
-        ['Download the archive', 'Settings, <b>Data</b>, then <b>Archive Old Records</b>. Tap Download Archive and save the file to iCloud Drive.', 'data-archive'],
-        ['Then delete them here', 'After the download, confirm the delete. The archive file keeps the jobs, invoices and photos.', '']
-      ],
-      see: ['x-backup']
     }
   }
 };
