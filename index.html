@@ -369,14 +369,14 @@ body.isoff{padding-top:calc(38px + env(safe-area-inset-top))}body.isoff .top{top
 #scrim.open{display:flex}
 #sheet{background:var(--bg);width:100%;max-width:640px;max-height:94%;overflow-y:auto;border-radius:18px 18px 0 0;padding-bottom:calc(16px + env(safe-area-inset-bottom));animation:up .22s ease-out;overscroll-behavior:contain;outline:0}
 @keyframes up{from{transform:translateY(28px);opacity:.6}}
-/* Search: its own page, like Safari. Results fill the top; the search box sits at the bottom, right above the keyboard. */
+/* Search: its own page. The search box is pinned to the top of the screen and stays there; results fill the space under it, above the keyboard. */
 html #scrim.find{top:var(--vvt,0px);bottom:auto;height:var(--vvh,100%);background:var(--bg);align-items:stretch;box-shadow:0 0 0 200vmax var(--bg)}
 #scrim.find #sheet{max-width:none;max-height:none;height:100%;border-radius:0;padding:0;display:flex;flex-direction:column;overflow:hidden;animation:fadein .14s ease-out}
 #sheet>.findpage{flex:1;min-height:0;display:flex;flex-direction:column;gap:0;padding:0}
-.findres{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:calc(env(safe-area-inset-top) + 14px) 16px 14px;display:grid;gap:12px;align-content:start}
+.findres{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:14px 16px calc(14px + env(safe-area-inset-bottom));display:grid;gap:12px;align-content:start}
+html.kbup .findres{padding-bottom:14px}
 .findres>.empty{margin-top:24px}
-.findbar{display:flex;align-items:center;gap:10px;padding:8px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--bg)}
-html.kbup .findbar{padding-bottom:8px}
+.findbar{order:-1;flex:none;display:flex;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top) + 8px) 12px 8px;border-bottom:1px solid var(--line);background:var(--bg)}
 .findbar .search{flex:1;min-width:0;margin:0}.findbar .search input{border-radius:99px;min-height:48px}
 .findx{flex:none;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}
 .findx svg{width:22px;height:22px}
@@ -424,7 +424,8 @@ input[type=checkbox]{width:24px;height:24px;min-height:0;padding:0;accent-color:
 .ut{flex:none;min-width:46px;height:36px;padding:0 8px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-size:13px;font-weight:700;cursor:pointer}.tuin{display:flex;gap:6px;align-items:center}.tuin input{flex:1;min-width:0}
 .todo{gap:10px;align-items:flex-start}.todo .tdck{width:22px;height:22px;margin:4px 0 0;flex:none;accent-color:var(--fill)}.todo.dn .t{text-decoration:line-through;color:var(--mute)}.tdh{margin:0 0 8px;font-size:20px}ol.steps{margin:6px 0;padding-left:20px}ol.steps li{margin:4px 0}
 .ctile{position:relative}
-.pick{display:block;width:100%;text-align:left;padding:16px;margin:0 0 10px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);font:inherit;cursor:pointer}.pick b{display:block;font-size:18px;margin-bottom:4px}.pick span{color:var(--mute);font-size:14px}
+.pick{display:block;width:100%;text-align:left;padding:16px;margin:0 0 10px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);font:inherit;cursor:pointer}.pick b{display:block;font-size:18px;margin-bottom:4px}
+.pick.pk-task{background:color-mix(in srgb,#e6b000 14%,var(--bg));border-color:color-mix(in srgb,#e6b000 45%,var(--line))}.pick.pk-job{background:color-mix(in srgb,var(--fill) 11%,var(--bg));border-color:color-mix(in srgb,var(--fill) 35%,var(--line))}.pick.pk-inv{background:var(--okbg);border-color:color-mix(in srgb,var(--ok) 35%,var(--line))}   /* Add New on the Calendar: the same colors as the calendar's dots */.pick span{color:var(--mute);font-size:14px;line-height:1.4;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;min-height:2.8em}   /* every pick card the same size: a title and two lines */
 .job .jsum .tt{font-family:var(--disp);font-size:19px}.jsum{display:flex;gap:12px;width:100%;text-align:left}.jl{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:2px}.jl .pill{margin-bottom:4px}.jsum .tt{font-weight:700;font-size:16px;line-height:1.25}.jsum .cust{font-weight:600;font-size:14px}.jsum .m{font-size:13px;color:var(--mute)}.jr{flex:none;max-width:45%;display:flex;flex-direction:column;align-items:flex-end;gap:8px;text-align:right}.jw b{display:block;font-size:14px}.jw b.mute{color:var(--mute);font-weight:600}.jw span{display:block;font-size:13px;color:var(--mute)}.ist{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:700;padding:3px 9px;border-radius:999px;white-space:nowrap}.ist i{width:7px;height:7px;border-radius:50%;background:currentColor;flex:none}.ist.due{background:var(--redbg);color:var(--red)}.ist.ok{background:var(--okbg);color:var(--ok)}.ist.est{background:color-mix(in srgb,var(--brand) 14%,transparent);color:var(--brand)}.ist.none{color:var(--mute);background:transparent;padding-right:0}.row.jrow{flex-direction:column;align-items:stretch;gap:6px}
 .dot.k-todo{background:#e6b000}
 .setrow .sic{width:34px;height:34px;flex:none;display:grid;place-items:center;border-radius:10px;background:color-mix(in srgb,var(--brand) 10%,transparent);font-size:17px}.setrow{align-items:center;gap:12px}
@@ -654,9 +655,9 @@ details.more>div{margin-top:8px}
 <div id="scrim"><div id="sheet" role="dialog" aria-modal="true" tabindex="-1"></div></div>
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script src="assets.js?v=202612121710"></script>
-<script src="catalog.js?v=202612121710"></script>
-<script src="content.js?v=202612121710"></script>
-<script src="app.js?v=202612121710"></script>
+<script src="assets.js?v=202612121800"></script>
+<script src="catalog.js?v=202612121800"></script>
+<script src="content.js?v=202612121800"></script>
+<script src="app.js?v=202612121800"></script>
 </body>
 </html>
