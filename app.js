@@ -5704,7 +5704,7 @@ const A = {
   calnew: el => { const day = el.dataset.day || today(); openSheet(() => sheetHead('Add New') + `<div class="sb">
     <p class="hint">For ${esc(fmtLong(day))}. Pick one to start.</p>
     <button class="pick pk-task" data-act="calpick" data-v="task" data-day="${esc(day)}"><b>Task</b><span>A to-do with a deadline${isStaff() ? ' for you or the team' : ''}, plus an optional reminder.</span></button>
-    <button class="pick pk-job" data-act="calpick" data-v="job" data-day="${esc(day)}"><b>Job</b><span>Schedule work for a customer on this day.</span></button>
+    <button class="pick pk-job" data-act="calpick" data-v="job" data-day="${esc(day)}"><b>Job</b><span>Schedule work for a customer on this day, with its tasks and crew.</span></button>
     ${isStaff() ? `<button class="pick pk-inv" data-act="calpick" data-v="inv"><b>Invoice</b><span>Bill a customer, same as New Invoice on the Invoices tab.</span></button>` : ''}
   </div>`, { tag: 'calnew' }); },
   calpick: el => { const v = el.dataset.v, day = el.dataset.day; closeSheet(); if (v === 'task') todoForm('', day); else if (v === 'job') jobForm(null, undefined, day); else if (isStaff()) invForm(null, ''); },
